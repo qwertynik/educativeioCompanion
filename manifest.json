@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Educative.io Companion",
+  "version": "1.0",
+  "description": "Adds a copy button to Educative.io UI",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.educative.io/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
